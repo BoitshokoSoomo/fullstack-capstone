@@ -1,0 +1,24 @@
+Command:
+curl http://localhost:5000/api/gifts
+
+Output:
+[
+  {
+    "_id": "665f00000000000000000001",
+    "title": "Oak Coffee Table",
+    "category": "Furniture",
+    "condition": "Good",
+    "location": "Austin, TX",
+    "description": "Solid wood coffee table with minor surface marks.",
+    "available": true
+  },
+  {
+    "_id": "665f00000000000000000002",
+    "title": "Bookshelf",
+    "category": "Furniture",
+    "condition": "Fair",
+    "location": "Denver, CO",
+    "description": "Tall five-shelf unit, useful for books or storage.",
+    "available": true
+  }
+]

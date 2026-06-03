@@ -1,0 +1,14 @@
+Command:
+curl -X POST http://localhost:5000/api/auth/register -H "Content-Type: application/json" -d "{\"name\":\"Jordan Lee\",\"email\":\"jordan@example.com\",\"password\":\"Passw0rd!\",\"location\":\"Austin, TX\"}"
+
+Output:
+{
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.example",
+  "user": {
+    "_id": "665f10000000000000000001",
+    "name": "Jordan Lee",
+    "email": "jordan@example.com",
+    "location": "Austin, TX",
+    "bio": ""
+  }
+}

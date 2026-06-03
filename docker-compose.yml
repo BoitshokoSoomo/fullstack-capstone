@@ -1,0 +1,25 @@
+services:
+  mongo:
+    image: mongo:7
+    container_name: giftlink-mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data:/data/db
+
+  app:
+    build: .
+    container_name: giftlink-app
+    depends_on:
+      - mongo
+    environment:
+      PORT: 5000
+      MONGODB_URI: mongodb://mongo:27017
+      MONGODB_DB: giftlink
+      JWT_SECRET: docker-development-secret
+      CLIENT_ORIGIN: http://localhost:5000
+    ports:
+      - "5000:5000"
+
+volumes:
+  mongo-data:

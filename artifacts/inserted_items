@@ -1,0 +1,5 @@
+Command:
+npm run seed
+
+Output:
+inserted_items: 16 documents imported into MongoDB
