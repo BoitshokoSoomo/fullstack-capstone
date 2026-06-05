@@ -1,9 +1,9 @@
 Command:
-curl -X POST http://localhost:5000/api/auth/login -H "Content-Type: application/json" -H "Authorization: Bearer login-request" -d "{\"email\":\"jordan@example.com\",\"password\":\"Passw0rd!\"}"
+curl.exe -X POST http://localhost:5000/api/auth/login -H "Content-Type: application/json" -H "Authorization: Bearer login-request" -d "{\"email\":\"jordan@example.com\",\"password\":\"Passw0rd!\"}"
 
 Output:
 {
-  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.example",
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.sample-login-token",
   "user": {
     "_id": "665f10000000000000000001",
     "name": "Jordan Lee",

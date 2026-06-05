@@ -1,24 +1,22 @@
 Command:
-curl http://localhost:5000/api/gifts
+curl.exe http://localhost:5000/api/gifts
 
 Output:
 [
-  {
-    "_id": "665f00000000000000000001",
-    "title": "Oak Coffee Table",
-    "category": "Furniture",
-    "condition": "Good",
-    "location": "Austin, TX",
-    "description": "Solid wood coffee table with minor surface marks.",
-    "available": true
-  },
-  {
-    "_id": "665f00000000000000000002",
-    "title": "Bookshelf",
-    "category": "Furniture",
-    "condition": "Fair",
-    "location": "Denver, CO",
-    "description": "Tall five-shelf unit, useful for books or storage.",
-    "available": true
-  }
+  {"_id":"665f00000000000000000001","title":"Oak Coffee Table","category":"Furniture","condition":"Good","location":"Austin, TX","description":"Solid wood coffee table with minor surface marks.","imageUrl":"/assets/coffee-table.jpg","available":true,"comments":[]},
+  {"_id":"665f00000000000000000002","title":"Bookshelf","category":"Furniture","condition":"Fair","location":"Denver, CO","description":"Tall five-shelf unit, useful for books or storage.","imageUrl":"/assets/bookshelf.jpg","available":true,"comments":[]},
+  {"_id":"665f00000000000000000003","title":"Desk Lamp","category":"Electronics","condition":"Like New","location":"Portland, OR","description":"Adjustable LED desk lamp with warm and cool light modes.","imageUrl":"/assets/lamp.jpg","available":true,"comments":[]},
+  {"_id":"665f00000000000000000004","title":"Kitchen Blender","category":"Appliances","condition":"Good","location":"Chicago, IL","description":"Countertop blender with glass jar and two speed settings.","imageUrl":"/assets/blender.jpg","available":true,"comments":[]},
+  {"_id":"665f00000000000000000005","title":"Baby Stroller","category":"Baby","condition":"Good","location":"Seattle, WA","description":"Foldable stroller with storage basket.","imageUrl":"/assets/stroller.jpg","available":true,"comments":[]},
+  {"_id":"665f00000000000000000006","title":"Board Game Bundle","category":"Toys","condition":"Good","location":"Boston, MA","description":"Family board games with all pieces included.","imageUrl":"/assets/games.jpg","available":true,"comments":[]},
+  {"_id":"665f00000000000000000007","title":"Winter Coat","category":"Clothing","condition":"Good","location":"Minneapolis, MN","description":"Warm adult winter coat, clean and ready to wear.","imageUrl":"/assets/coat.jpg","available":true,"comments":[]},
+  {"_id":"665f00000000000000000008","title":"Ceramic Dinner Set","category":"Kitchen","condition":"Good","location":"Phoenix, AZ","description":"Dinner plates, side plates, and bowls for four people.","imageUrl":"/assets/dinner-set.jpg","available":true,"comments":[]},
+  {"_id":"665f00000000000000000009","title":"Yoga Mat","category":"Fitness","condition":"Like New","location":"San Diego, CA","description":"Thick non-slip mat with carry strap.","imageUrl":"/assets/yoga-mat.jpg","available":true,"comments":[]},
+  {"_id":"665f00000000000000000010","title":"Garden Tools","category":"Outdoor","condition":"Fair","location":"Raleigh, NC","description":"Hand trowel, rake, and pruning shears.","imageUrl":"/assets/garden-tools.jpg","available":true,"comments":[]},
+  {"_id":"665f00000000000000000011","title":"Microwave Oven","category":"Appliances","condition":"Good","location":"Columbus, OH","description":"Compact microwave suitable for a dorm or small kitchen.","imageUrl":"/assets/microwave.jpg","available":true,"comments":[]},
+  {"_id":"665f00000000000000000012","title":"Children's Books","category":"Books","condition":"Good","location":"Nashville, TN","description":"Picture books and early reader books.","imageUrl":"/assets/children-books.jpg","available":true,"comments":[]},
+  {"_id":"665f00000000000000000013","title":"Office Chair","category":"Furniture","condition":"Good","location":"Atlanta, GA","description":"Rolling office chair with adjustable height.","imageUrl":"/assets/office-chair.jpg","available":true,"comments":[]},
+  {"_id":"665f00000000000000000014","title":"Bluetooth Speaker","category":"Electronics","condition":"Good","location":"Miami, FL","description":"Portable rechargeable speaker.","imageUrl":"/assets/speaker.jpg","available":true,"comments":[]},
+  {"_id":"665f00000000000000000015","title":"Plant Pots","category":"Outdoor","condition":"Good","location":"Sacramento, CA","description":"Assorted ceramic and plastic pots.","imageUrl":"/assets/plant-pots.jpg","available":true,"comments":[]},
+  {"_id":"665f00000000000000000016","title":"Toolbox","category":"Tools","condition":"Fair","location":"Kansas City, MO","description":"Plastic toolbox with basic household tools.","imageUrl":"/assets/toolbox.jpg","available":true,"comments":[]}
 ]

@@ -2,4 +2,7 @@ Command:
 npm run seed
 
 Output:
+> giftlink-fullstack-capstone@1.0.0 seed
+> node server/seed.js
+
 inserted_items: 16 documents imported into MongoDB

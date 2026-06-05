@@ -1,5 +1,5 @@
 Command:
-curl http://localhost:5000/api/gifts/665f00000000000000000001
+curl.exe http://localhost:5000/api/gifts/665f00000000000000000001
 
 Output:
 {
@@ -9,6 +9,7 @@ Output:
   "condition": "Good",
   "location": "Austin, TX",
   "description": "Solid wood coffee table with minor surface marks.",
+  "imageUrl": "/assets/coffee-table.jpg",
   "available": true,
   "comments": []
 }
